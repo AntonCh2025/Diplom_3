@@ -25,6 +25,7 @@ class ResetPasswordPage(BasePage):
 
     @allure.step("Нажать элемент Показать пароль")
     def show_password_element_click(self):
+        self.wait_divs_invisible()
         self.element_click(RP.SHOW_PASSWORD_EYE)
 
     @allure.step("Проверить, что открылась страница установки нового пароля")
